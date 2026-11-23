@@ -188,17 +188,17 @@ Arduino IDE下载之后，双击下载的`arduino_ide_xxxx.dmg`文件并按照�
 
 ![Img](./media/Arduino_2.3.6-a30-1.png)
 
-2\. 点击“**文件** ——>**首选项...**”，在**其他开发板管理器地址**中，将ESP32开发板的链接：`https://espressif.github.io/arduino-esp32/package_esp32_index.json` 复制粘贴至文本框中，然后单击 “**确定**”.
+2\. 点击“**文件** ——>**首选项...**”，在**其他开发板管理器地址**中，将ESP32开发板的链接：`https://jihulab.com/esp-mirror/espressif/arduino-esp32/-/raw/gh-pages/package_esp32_index_cn.json` 复制粘贴至文本框中，然后单击 “**确定**”.
 
 ![Img](./media/Arduino_2.3.6-a30-2.png)
 
 ![Img](./media/Arduino_2.3.6-a30-3.png)
 
-![Img](./media/Arduino_2.3.6-a30-4.png)
+![image-20261123083136111](media/image-20261123083136111.png)
 
 3\. 再点击 “**确定**”。
 
-![a31](./media/Arduino_2.3.6-a31.png)
+![image-20261123083224518](media/image-20261123083224518.png)
 
 4\. 点击左边的开发板小图标，打开开发板选项。
 
@@ -208,9 +208,17 @@ Arduino IDE下载之后，双击下载的`arduino_ide_xxxx.dmg`文件并按照�
 
 ⚠️ **注意：本教程使用的是 ESP32 3.2.1 版本的ESP32开发板，请保持一致，以免出现代码不兼容情况。**
 
-![Img](./media/Arduino_2.3.6-a32-1.png)
+![image-20261123083614743](media/image-20261123083614743.png)
 
-![a33](./media/Arduino_2.3.6-a33.png)
+选择3.2.1-cn版本，点击安装
+
+![image-20261123083738736](media/image-20261123083738736.png)
+
+![image-20261123084257005](media/image-20261123084257005.png)
+
+安装完成
+
+![image-20261123084225374](media/image-20261123084225374.png)
 
 ⚠️ **特别提醒：假如，由于网络问题实在是下载安装不了ESP32开发板，我们也提供有ESP32开发板的压缩包**，**ESP32开发板的压缩包下载地址：** [https://pan.baidu.com/s/10mfU2_aNru2dizP0vAFXlw?pwd=95ih](https://pan.baidu.com/s/10mfU2_aNru2dizP0vAFXlw?pwd=95ih) 
 
@@ -228,7 +236,7 @@ Arduino IDE下载之后，双击下载的`arduino_ide_xxxx.dmg`文件并按照�
 
 6\. 安装成功后，重新启动 Arduino IDE，然后点击“**工具**” → “**开发板:**”，这样就可以看到安装成功的ESP32开发板。安装成功如图：
 
-![a34](./media/Arduino_2.3.6-a34.png)
+![image-20261123084626758](media/image-20261123084626758.png)
 
 ![Img](./media/Arduino_2.3.6-ba10.png)
 
@@ -238,17 +246,17 @@ Arduino IDE下载之后，双击下载的`arduino_ide_xxxx.dmg`文件并按照�
 
 **安装ESP32开发板步骤如下：**
 
-1\. 首先打开Arduino IDE，点击“**Arduino IDE** ——>**首选项...**”，在**其他开发板管理器地址**中，将ESP32开发板的链接：`https://espressif.github.io/arduino-esp32/package_esp32_index.json` 复制粘贴至文本框中，，然后单击 “**确定**”.
+1\. 首先打开Arduino IDE，点击“**Arduino IDE** ——>**首选项...**”，在**其他开发板管理器地址**中，将ESP32开发板的链接：`https://jihulab.com/esp-mirror/espressif/arduino-esp32/-/raw/gh-pages/package_esp32_index_cn.json` 复制粘贴至文本框中，，然后单击 “**确定**”.
 
 ![Img](./media/Arduino_2.3.6-ba01.png)
 
 ![Img](./media/Arduino_2.3.6-ba02.png)
 
-![Img](./media/Arduino_2.3.6-ba03.png)
+![image-20261123083136111](media/image-20261123083136111.png)
 
 3\. 再点击 “**确定**”。
 
-![Img](./media/Arduino_2.3.6-ba04.png)
+![image-20261123083224518](media/image-20261123083224518.png)
 
 4\. 点击 “**工具**” ——> “**开发板**”  ——> “**开发板管理器...**”。
 
@@ -258,9 +266,17 @@ Arduino IDE下载之后，双击下载的`arduino_ide_xxxx.dmg`文件并按照�
 
 ⚠️ **注意：本教程使用的是 ESP32 3.2.1 版本的ESP32开发板，请保持一致，以免出现代码不兼容情况。**
 
-![Img](./media/Arduino_2.3.6-ba07.png)
+![image-20261123085123807](D:\Desktop\KE3050-中文资料 V13\media\image-20261123085123807.png)
 
-![Img](./media/Arduino_2.3.6-ba08.png)
+选择3.2.1-cn版本，点击安装
+
+![image-20261123085049821](D:\Desktop\KE3050-中文资料 V13\media\image-20261123085049821.png)
+
+![image-20261123085032695](D:\Desktop\KE3050-中文资料 V13\media\image-20261123085032695.png)
+
+安装完成
+
+![image-20261123084225374](media/image-20261123084225374.png)
 
 6\. 安装成功后，重新启动 Arduino IDE，然后点击“**工具**” → “**开发板:**”，这样就可以看到安装成功的ESP32开发板。安装成功如图：
 
